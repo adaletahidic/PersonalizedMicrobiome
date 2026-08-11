@@ -1,0 +1,2 @@
+total_samples,total_patients,total_features,patients_ge_2_timepoints,patients_ge_3_timepoints,patients_ge_4_timepoints,patients_ge_5_timepoints,patients_ge_6_timepoints,trajectory_patients
+207,79,932,35,28,21,18,11,28

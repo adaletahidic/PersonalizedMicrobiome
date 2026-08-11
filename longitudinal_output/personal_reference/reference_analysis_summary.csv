@@ -1,0 +1,2 @@
+total_samples,total_patients,total_features,features_used,observations_with_reference,mean_personal_distance,median_personal_distance,std_personal_distance,max_personal_distance
+207,79,932,100,128,0.18906111268067083,0.15763793762078349,0.13371552780502352,0.70404995650351

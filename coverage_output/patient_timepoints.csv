@@ -1,0 +1,80 @@
+participant_id,weeks
+C3001,"[np.float64(0.0), np.float64(2.0), np.float64(4.0), np.float64(6.0), np.float64(8.0), np.float64(12.0), np.float64(14.0), np.float64(16.0), np.float64(18.0)]"
+C3002,"[np.float64(0.0), np.float64(2.0), np.float64(4.0), np.float64(6.0), np.float64(8.0), np.float64(10.0), np.float64(12.0)]"
+C3003,"[np.float64(2.0), np.float64(3.0), np.float64(7.0), np.float64(11.0)]"
+C3004,"[np.float64(0.0), np.float64(4.0), np.float64(6.0), np.float64(8.0), np.float64(10.0)]"
+C3005,"[np.float64(1.0), np.float64(4.0), np.float64(7.0), np.float64(9.0)]"
+C3006,"[np.float64(0.0), np.float64(1.0), np.float64(6.0)]"
+C3007,"[np.float64(0.0), np.float64(5.0)]"
+C3008,"[np.float64(0.0), np.float64(4.0), np.float64(7.0)]"
+C3010,"[np.float64(0.0), np.float64(7.0)]"
+C3011,"[np.float64(0.0), np.float64(6.0), np.float64(14.0), np.float64(16.0), np.float64(34.0)]"
+C3012,[np.float64(0.0)]
+C3013,"[np.float64(0.0), np.float64(2.0), np.float64(8.0), np.float64(14.0), np.float64(17.0), np.float64(26.0), np.float64(36.0)]"
+C3015,[np.float64(0.0)]
+C3016,[np.float64(0.0)]
+C3017,"[np.float64(0.0), np.float64(6.0), np.float64(16.0), np.float64(26.0), np.float64(38.0), np.float64(46.0)]"
+C3027,[np.float64(0.0)]
+C3030,[np.float64(0.0)]
+C3034,[np.float64(0.0)]
+E5001,"[np.float64(0.0), np.float64(2.0), np.float64(6.0), np.float64(12.0), np.float64(14.0), np.float64(15.0)]"
+E5002,"[np.float64(2.0), np.float64(4.0), np.float64(5.0), np.float64(7.0), np.float64(9.0)]"
+E5003,[np.float64(1.0)]
+E5004,"[np.float64(1.0), np.float64(3.0), np.float64(5.0), np.float64(9.0)]"
+E5006,"[np.float64(0.0), np.float64(3.0)]"
+E5008,"[np.float64(1.0), np.float64(2.0), np.float64(4.0)]"
+E5013,[np.float64(0.0)]
+H4001,"[np.float64(5.0), np.float64(7.0), np.float64(10.0), np.float64(11.0), np.float64(13.0), np.float64(15.0), np.float64(17.0)]"
+H4004,"[np.float64(2.0), np.float64(4.0)]"
+H4006,"[np.float64(4.0), np.float64(6.0)]"
+H4007,"[np.float64(0.0), np.float64(6.0)]"
+H4008,"[np.float64(0.0), np.float64(2.0), np.float64(4.0), np.float64(6.0), np.float64(8.0), np.float64(11.0), np.float64(16.0), np.float64(24.0), np.float64(32.0)]"
+H4009,"[np.float64(0.0), np.float64(1.0), np.float64(3.0), np.float64(7.0), np.float64(15.0), np.float64(19.0), np.float64(23.0)]"
+H4010,"[np.float64(0.0), np.float64(2.0), np.float64(6.0)]"
+H4011,[np.float64(0.0)]
+H4012,[np.float64(0.0)]
+H4013,"[np.float64(0.0), np.float64(5.0), np.float64(7.0)]"
+H4014,[np.float64(0.0)]
+H4016,"[np.float64(0.0), np.float64(8.0)]"
+H4017,[np.float64(0.0)]
+H4018,[np.float64(0.0)]
+H4019,[np.float64(0.0)]
+H4022,[np.float64(0.0)]
+H4023,[np.float64(0.0)]
+H4024,[np.float64(0.0)]
+H4027,[np.float64(2.0)]
+H4031,[np.float64(0.0)]
+H4032,[np.float64(4.0)]
+H4035,[np.float64(0.0)]
+H4038,[np.float64(20.0)]
+H4040,[np.float64(0.0)]
+H4042,[np.float64(0.0)]
+M2008,"[np.float64(14.0), np.float64(18.0), np.float64(21.0), np.float64(22.0), np.float64(25.0), np.float64(27.0), np.float64(31.0)]"
+M2010,"[np.float64(6.0), np.float64(19.0), np.float64(22.0)]"
+M2014,"[np.float64(4.0), np.float64(8.0), np.float64(10.0), np.float64(12.0), np.float64(16.0), np.float64(18.0), np.float64(20.0), np.float64(22.0)]"
+M2021,"[np.float64(0.0), np.float64(4.0), np.float64(6.0), np.float64(10.0), np.float64(12.0)]"
+M2024,[np.float64(0.0)]
+M2025,"[np.float64(0.0), np.float64(3.0), np.float64(6.0), np.float64(8.0), np.float64(14.0)]"
+M2026,"[np.float64(0.0), np.float64(2.0), np.float64(4.0), np.float64(6.0), np.float64(12.0)]"
+M2027,"[np.float64(0.0), np.float64(2.0), np.float64(4.0), np.float64(8.0), np.float64(11.0)]"
+M2028,"[np.float64(0.0), np.float64(2.0), np.float64(6.0)]"
+M2041,[np.float64(0.0)]
+M2042,[np.float64(0.0)]
+M2048,[np.float64(9.0)]
+M2059,[np.float64(0.0)]
+M2060,[np.float64(2.0)]
+M2064,[np.float64(0.0)]
+M2068,[np.float64(0.0)]
+M2069,[np.float64(2.0)]
+M2071,[np.float64(0.0)]
+M2075,[np.float64(5.0)]
+M2077,[np.float64(0.0)]
+M2079,[np.float64(0.0)]
+M2085,[np.float64(0.0)]
+P6005,[np.float64(0.0)]
+P6009,"[np.float64(0.0), np.float64(3.0), np.float64(13.0), np.float64(15.0), np.float64(25.0), np.float64(43.0), np.float64(46.0)]"
+P6012,[np.float64(0.0)]
+P6014,[np.float64(9.0)]
+P6016,[np.float64(0.0)]
+P6024,[np.float64(6.0)]
+P6033,[np.float64(15.0)]

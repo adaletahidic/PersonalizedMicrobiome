@@ -1,0 +1,12 @@
+data_type,count
+metagenomics,1638
+metatranscriptomics,835
+viromics,703
+metabolomics,546
+proteomics,450
+methylome,449
+host_transcriptomics,252
+serology,210
+stool_16S,180
+biopsy_16S,178
+host_genome,92
