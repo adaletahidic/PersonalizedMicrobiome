@@ -1,0 +1,219 @@
+STEP 13 - FINAL HYPOTHESIS TESTING
+======================================================================
+
+The analysis uses strict patient-held-out out-of-fold predictions from Step 11.
+
+Negative paired differences indicate lower prediction error for the first method in each comparison.
+
+Primary inferential models:
+- Random Forest
+- Gradient Boosting
+- SVR
+- KNN
+
+MLP was excluded from the primary inferential comparison because of severe numerical instability in Step 11.
+
+
+----------------------------------------------------------------------
+PERSONAL VS POPULATION
+----------------------------------------------------------------------
+
+Model: Random Forest
+Paired patients: 29
+Mean MAE difference: -0.000803
+MAE 95% CI: [-0.021334, 0.020028]
+MAE Wilcoxon p: 0.949070
+MAE permutation p: 0.941806
+MAE Cohen dz: -0.014052
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.004006
+RMSE 95% CI: [-0.025358, 0.016458]
+RMSE Wilcoxon p: 0.831357
+RMSE permutation p: 0.708329
+RMSE Cohen dz: -0.068583
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+Model: Gradient Boosting
+Paired patients: 29
+Mean MAE difference: 0.007257
+MAE 95% CI: [-0.012979, 0.029021]
+MAE Wilcoxon p: 0.654464
+MAE permutation p: 0.514949
+MAE Cohen dz: 0.124860
+MAE interpretation: EVIDENCE FAVORS SECOND METHOD
+Mean RMSE difference: 0.003419
+RMSE 95% CI: [-0.019494, 0.025749]
+RMSE Wilcoxon p: 0.654464
+RMSE permutation p: 0.770523
+RMSE Cohen dz: 0.054776
+RMSE interpretation: EVIDENCE FAVORS SECOND METHOD
+
+Model: SVR
+Paired patients: 29
+Mean MAE difference: -0.006523
+MAE 95% CI: [-0.024538, 0.009335]
+MAE Wilcoxon p: 0.881510
+MAE permutation p: 0.484252
+MAE Cohen dz: -0.135430
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.010428
+RMSE 95% CI: [-0.030751, 0.007681]
+RMSE Wilcoxon p: 0.898341
+RMSE permutation p: 0.313869
+RMSE Cohen dz: -0.193662
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+Model: KNN
+Paired patients: 29
+Mean MAE difference: -0.007722
+MAE 95% CI: [-0.022600, 0.008140]
+MAE Wilcoxon p: 0.247025
+MAE permutation p: 0.331467
+MAE Cohen dz: -0.182223
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.013669
+RMSE 95% CI: [-0.030458, 0.002688]
+RMSE Wilcoxon p: 0.162163
+RMSE permutation p: 0.123288
+RMSE Cohen dz: -0.293898
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+----------------------------------------------------------------------
+HYBRID VS POPULATION
+----------------------------------------------------------------------
+
+Model: Random Forest
+Paired patients: 29
+Mean MAE difference: 0.000182
+MAE 95% CI: [-0.019102, 0.020064]
+MAE Wilcoxon p: 0.864731
+MAE permutation p: 0.983302
+MAE Cohen dz: 0.003355
+MAE interpretation: EVIDENCE FAVORS SECOND METHOD
+Mean RMSE difference: -0.002620
+RMSE 95% CI: [-0.023184, 0.017150]
+RMSE Wilcoxon p: 0.881510
+RMSE permutation p: 0.797620
+RMSE Cohen dz: -0.046989
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+Model: Gradient Boosting
+Paired patients: 29
+Mean MAE difference: 0.008492
+MAE 95% CI: [-0.010098, 0.029319]
+MAE Wilcoxon p: 0.579282
+MAE permutation p: 0.424858
+MAE Cohen dz: 0.154769
+MAE interpretation: EVIDENCE FAVORS SECOND METHOD
+Mean RMSE difference: 0.004066
+RMSE 95% CI: [-0.016926, 0.025078]
+RMSE Wilcoxon p: 0.608884
+RMSE permutation p: 0.710629
+RMSE Cohen dz: 0.069856
+RMSE interpretation: EVIDENCE FAVORS SECOND METHOD
+
+Model: SVR
+Paired patients: 29
+Mean MAE difference: -0.006788
+MAE 95% CI: [-0.024948, 0.009124]
+MAE Wilcoxon p: 0.898341
+MAE permutation p: 0.467253
+MAE Cohen dz: -0.140463
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.010736
+RMSE 95% CI: [-0.031148, 0.007390]
+RMSE Wilcoxon p: 0.831357
+RMSE permutation p: 0.300170
+RMSE Cohen dz: -0.199001
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+Model: KNN
+Paired patients: 29
+Mean MAE difference: -0.007995
+MAE 95% CI: [-0.022757, 0.007839]
+MAE Wilcoxon p: 0.197625
+MAE permutation p: 0.311569
+MAE Cohen dz: -0.189054
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.014112
+RMSE 95% CI: [-0.030856, 0.002220]
+RMSE Wilcoxon p: 0.131591
+RMSE permutation p: 0.110989
+RMSE Cohen dz: -0.304413
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+----------------------------------------------------------------------
+HYBRID VS PERSONAL
+----------------------------------------------------------------------
+
+Model: Random Forest
+Paired patients: 29
+Mean MAE difference: 0.000985
+MAE 95% CI: [-0.001358, 0.003395]
+MAE Wilcoxon p: 0.594001
+MAE permutation p: 0.437056
+MAE Cohen dz: 0.146762
+MAE interpretation: EVIDENCE FAVORS SECOND METHOD
+Mean RMSE difference: 0.001385
+RMSE 95% CI: [-0.001032, 0.003995]
+RMSE Wilcoxon p: 0.429367
+RMSE permutation p: 0.308469
+RMSE Cohen dz: 0.197770
+RMSE interpretation: EVIDENCE FAVORS SECOND METHOD
+
+Model: Gradient Boosting
+Paired patients: 29
+Mean MAE difference: 0.001235
+MAE 95% CI: [-0.002832, 0.005407]
+MAE Wilcoxon p: 0.685574
+MAE permutation p: 0.584742
+MAE Cohen dz: 0.106571
+MAE interpretation: EVIDENCE FAVORS SECOND METHOD
+Mean RMSE difference: 0.000646
+RMSE 95% CI: [-0.003503, 0.004986]
+RMSE Wilcoxon p: 0.898341
+RMSE permutation p: 0.775722
+RMSE Cohen dz: 0.054120
+RMSE interpretation: EVIDENCE FAVORS SECOND METHOD
+
+Model: SVR
+Paired patients: 29
+Mean MAE difference: -0.000264
+MAE 95% CI: [-0.000644, 0.000103]
+MAE Wilcoxon p: 0.294118
+MAE permutation p: 0.197480
+MAE Cohen dz: -0.248411
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.000308
+RMSE 95% CI: [-0.000684, 0.000066]
+RMSE Wilcoxon p: 0.175744
+RMSE permutation p: 0.123088
+RMSE Cohen dz: -0.297845
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+Model: KNN
+Paired patients: 29
+Mean MAE difference: -0.000273
+MAE 95% CI: [-0.000977, 0.000189]
+MAE Wilcoxon p: 0.701329
+MAE permutation p: 0.588841
+MAE Cohen dz: -0.159196
+MAE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+Mean RMSE difference: -0.000443
+RMSE 95% CI: [-0.001281, 0.000020]
+RMSE Wilcoxon p: 0.205330
+RMSE permutation p: 0.212879
+RMSE Cohen dz: -0.207003
+RMSE interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+======================================================================
+SCIENTIFIC INTERPRETATION
+======================================================================
+
+The purpose of Step 13 is to determine whether the apparent benefit of patient-specific referencing persists under paired patient-level statistical testing using strictly held-out predictions.
+
+A statistically supported personalization effect requires a favorable direction, a confidence interval excluding zero, and consistent paired statistical evidence.
+
+Failure to reach statistical significance does not demonstrate that personalization is ineffective. It indicates that the available sample size and observed effect are insufficient to establish superiority with the current dataset.
+
+The target remains future microbiome trajectory shift and should not be interpreted as direct clinical IBD flare prediction.

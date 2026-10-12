@@ -1,0 +1,6 @@
+model,personal_lower_mae,personal_lower_rmse,mae_significant,rmse_significant
+Random Forest,True,True,False,False
+Gradient Boosting,False,False,False,False
+SVR,True,True,False,False
+KNN,True,True,False,False
+MLP,True,True,False,False

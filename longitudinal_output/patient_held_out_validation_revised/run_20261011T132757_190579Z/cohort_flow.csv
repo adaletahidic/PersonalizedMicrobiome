@@ -1,0 +1,5 @@
+stage,observations,patients
+input_sample_records,207,79
+distinct_week_visits_after_qc,206,79
+visits_with_next_visit,127,35
+matched_primary_target_visits,43,18

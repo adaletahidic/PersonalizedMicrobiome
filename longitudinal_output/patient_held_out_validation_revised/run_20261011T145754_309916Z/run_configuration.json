@@ -1,0 +1,43 @@
+{
+  "arguments": {
+    "input": "C:\\Endava\\EndevLocal\\PersonalizedMicrobiome\\longitudinal_output\\ibdmdb_longitudinal_mgx.csv",
+    "output": "C:\\Endava\\EndevLocal\\PersonalizedMicrobiome\\longitudinal_output\\patient_held_out_validation_revised",
+    "taxon_level": "species",
+    "feature_list": null,
+    "features": 50,
+    "min_history": 1,
+    "folds": 5,
+    "bootstrap": 5000,
+    "permutations": 200000,
+    "seed": 42,
+    "trees": 300,
+    "jobs": -1,
+    "same_week": "aggregate",
+    "include_mlp": false,
+    "include_xgboost": false,
+    "no_plots": false
+  },
+  "qc": {
+    "input_rows": 207,
+    "input_patients": 79,
+    "input_columns": 940,
+    "same_week_policy": "aggregate",
+    "missing_abundances_replaced_by_zero": 0,
+    "identical_repeated_sample_records_removed": 0,
+    "zero_abundance_samples_removed": 0,
+    "same_week_groups_with_multiple_samples": 1,
+    "distinct_week_visits": 206,
+    "patients_after_profile_qc": 79,
+    "fixed_panel_features": 578,
+    "panel_definition": "species",
+    "input_sha256": "e1f723af8bf44958507c02bab0d86d028a39a98deaaeca532ebe93c40898748c"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.0"
+  },
+  "script_sha256": "f9e8bb5ed5f7a6c21437f2f56720f9111bfddd2c5ad72a53fea477a4d2a6d80c"
+}

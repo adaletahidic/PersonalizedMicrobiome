@@ -1,0 +1,55 @@
+STEP 15 - FINAL EVIDENCE SYNTHESIS
+======================================================================
+
+Research question:
+Does a patient-specific microbiome reference improve prediction of future trajectory shift compared with a population-level reference?
+
+OVERALL EVIDENCE CLASS:
+FAVORABLE_PERSONALIZATION_SIGNAL_BUT_NOT_CONFIRMED
+
+SUMMARY OF MODEL-LEVEL RESULTS:
+- Models evaluated: 5
+- Personal lower MAE: 4/5
+- Personal lower RMSE: 4/5
+- Statistically supported MAE advantages: 0/5
+- Statistically supported RMSE advantages: 0/5
+
+INTERPRETATION:
+The results show a favorable and reasonably consistent direction for patient-specific personalization.
+Personal references achieved lower MAE in 4 of 5 models and lower RMSE in 4 of 5 models.
+However, the paired statistical analyses did not provide statistically supported evidence of Personal superiority over Population.
+Therefore, personalization should be described as a promising signal rather than a statistically established advantage.
+
+IMPORTANT STATISTICAL QUALIFICATION:
+Step 12 found no statistically supported Personal versus Population advantage for MAE or RMSE.
+Confidence intervals for the paired differences included zero, and permutation/Wilcoxon tests did not establish statistical significance.
+
+PATIENT-HELD-OUT VALIDATION:
+Step 11 evaluated completely held-out patients, providing a substantially stricter assessment than pooled observation-level validation.
+The patient-held-out results therefore provide the primary evidence for generalization to unseen patients.
+
+ROBUSTNESS:
+Step 14 examined model consistency and sensitivity to extreme patients.
+The observed personalization direction is therefore best interpreted as a robustness signal rather than as statistical confirmation.
+
+KNN:
+KNN personal-better MAE: True
+KNN personal-better RMSE: True
+KNN patient MAE win rate: 0.5862
+KNN patient RMSE win rate: 0.5517
+KNN is therefore a useful candidate for the personalization hypothesis, but the KNN result alone should not be presented as proof of general personalization superiority.
+
+SCOPE OF THE PREDICTION TASK:
+The prediction target represents future microbiome trajectory shift/anomaly behavior.
+This analysis does NOT establish prediction of clinical IBD flare, diagnosis, treatment response, or clinical outcome.
+
+RECOMMENDED SCIENTIFIC CLAIM:
+The results provide evidence consistent with a modest benefit from patient-specific microbiome references, but this advantage is not statistically confirmed.
+The findings therefore motivate further validation on larger and independent longitudinal cohorts.
+
+WHAT SHOULD NOT BE CLAIMED:
+- Do not claim that personalization is statistically proven superior.
+- Do not claim clinical IBD flare prediction.
+- Do not generalize the finding beyond the evaluated longitudinal microbiome trajectory-shift task.
+
+END OF STEP 15.

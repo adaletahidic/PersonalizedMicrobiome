@@ -1,0 +1,6 @@
+model,personal_better_mae,personal_better_rmse,mae_statistically_supported,rmse_statistically_supported,personal_mae_win_rate,personal_rmse_win_rate,mae_direction_preserved_after_trim,rmse_direction_preserved_after_trim,direction_score,statistical_support_score,robustness_score,sensitivity_score,total_descriptive_score,evidence_class
+Gradient Boosting,False,False,False,False,0.4137931034482758,0.3793103448275862,True,True,0,0,0,2,2,NO_PERSONALIZATION_ADVANTAGE
+KNN,True,True,False,False,0.5862068965517241,0.5517241379310345,True,True,2,0,2,2,6,CONSISTENT_BUT_NOT_STATISTICALLY_CONFIRMED
+MLP,True,True,False,False,,,False,False,2,0,0,0,2,PARTIAL_OR_MIXED_PERSONALIZATION_SIGNAL
+Random Forest,True,True,False,False,0.5172413793103449,0.4827586206896552,True,True,2,0,1,2,5,CONSISTENT_BUT_NOT_STATISTICALLY_CONFIRMED
+SVR,True,True,False,False,0.4482758620689655,0.4137931034482758,False,True,2,0,0,1,3,PARTIAL_OR_MIXED_PERSONALIZATION_SIGNAL

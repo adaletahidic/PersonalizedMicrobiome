@@ -1,0 +1,76 @@
+STEP 12 - STATISTICAL ROBUSTNESS ANALYSIS
+======================================================================
+
+MODEL: Random Forest
+Paired patients: 29
+Personal better MAE: 15
+Population better MAE: 14
+Mean MAE difference (Personal - Population): -0.000803
+MAE bootstrap 95% CI: [-0.021334, 0.020028]
+MAE Wilcoxon p: 0.94907
+MAE permutation p: 0.941806
+Mean RMSE difference (Personal - Population): -0.004006
+RMSE bootstrap 95% CI: [-0.025179, 0.016745]
+RMSE Wilcoxon p: 0.831357
+RMSE permutation p: 0.714129
+Interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+MODEL: Gradient Boosting
+Paired patients: 29
+Personal better MAE: 12
+Population better MAE: 17
+Mean MAE difference (Personal - Population): 0.007257
+MAE bootstrap 95% CI: [-0.012979, 0.029021]
+MAE Wilcoxon p: 0.654464
+MAE permutation p: 0.514949
+Mean RMSE difference (Personal - Population): 0.003419
+RMSE bootstrap 95% CI: [-0.019284, 0.025449]
+RMSE Wilcoxon p: 0.654464
+RMSE permutation p: 0.780122
+Interpretation: NO EVIDENCE OF PERSONAL ADVANTAGE
+
+MODEL: SVR
+Paired patients: 29
+Personal better MAE: 13
+Population better MAE: 16
+Mean MAE difference (Personal - Population): -0.006523
+MAE bootstrap 95% CI: [-0.024538, 0.009335]
+MAE Wilcoxon p: 0.88151
+MAE permutation p: 0.484252
+Mean RMSE difference (Personal - Population): -0.010428
+RMSE bootstrap 95% CI: [-0.030592, 0.007384]
+RMSE Wilcoxon p: 0.898341
+RMSE permutation p: 0.310969
+Interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+MODEL: KNN
+Paired patients: 29
+Personal better MAE: 17
+Population better MAE: 12
+Mean MAE difference (Personal - Population): -0.007722
+MAE bootstrap 95% CI: [-0.022600, 0.008140]
+MAE Wilcoxon p: 0.247025
+MAE permutation p: 0.331467
+Mean RMSE difference (Personal - Population): -0.013669
+RMSE bootstrap 95% CI: [-0.030393, 0.003547]
+RMSE Wilcoxon p: 0.162163
+RMSE permutation p: 0.122088
+Interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+MODEL: MLP
+Paired patients: 29
+Personal better MAE: 12
+Population better MAE: 17
+Mean MAE difference (Personal - Population): -43.419512
+MAE bootstrap 95% CI: [-130.345294, 0.127463]
+MAE Wilcoxon p: 0.864731
+MAE permutation p: 0.49955
+Mean RMSE difference (Personal - Population): -43.508427
+RMSE bootstrap 95% CI: [-130.555575, 0.095245]
+RMSE Wilcoxon p: 1
+RMSE permutation p: 0.379162
+Interpretation: FAVORABLE DIRECTION, BUT NOT STATISTICALLY CONFIRMED
+
+
+IMPORTANT:
+The analysis evaluates prediction of future microbiome trajectory shift, not clinical IBD flare.

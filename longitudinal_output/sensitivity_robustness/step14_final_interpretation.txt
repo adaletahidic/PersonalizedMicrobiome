@@ -1,0 +1,46 @@
+STEP 14 - FINAL SENSITIVITY AND ROBUSTNESS ANALYSIS
+
+Primary purpose:
+Assess whether the observed personalization effect is robust to model choice, patient heterogeneity, and longitudinal observation count.
+
+Primary models:
+Random Forest, Gradient Boosting, SVR, KNN
+
+MLP was excluded from the primary robustness inference because of severe instability observed in Steps 11-13.
+
+PERSONAL vs POPULATION
+Models with lower Personal MAE: 3/4
+Models with lower Personal RMSE: 3/4
+
+HYBRID vs POPULATION
+Models with lower Hybrid MAE: 2/4
+Models with lower Hybrid RMSE: 3/4
+
+Personalization shows a directionally consistent MAE advantage across most primary models.
+
+OBSERVATION COUNT SENSITIVITY
+Patients with >= 2 observations: 4 models; mean ΔMAE across models = -0.001948
+Patients with >= 3 observations: 4 models; mean ΔMAE across models = -0.005046
+Patients with >= 4 observations: 4 models; mean ΔMAE across models = -0.009012
+Patients with >= 5 observations: 4 models; mean ΔMAE across models = -0.015983
+
+EXTREME PATIENT SENSITIVITY
+Random Forest: full mean ΔMAE = -0.000803; trimmed mean ΔMAE = -0.001824
+Gradient Boosting: full mean ΔMAE = 0.007257; trimmed mean ΔMAE = 0.006091
+SVR: full mean ΔMAE = -0.006523; trimmed mean ΔMAE = 0.002700
+KNN: full mean ΔMAE = -0.007722; trimmed mean ΔMAE = -0.009062
+
+FINAL SCIENTIFIC INTERPRETATION
+
+The strict patient-held-out analysis demonstrates that patient-specific references can provide favorable predictive performance, particularly for KNN and in the hybrid formulation.
+
+However, the sensitivity analyses should be interpreted as robustness evidence rather than proof of universal personalization superiority.
+
+The appropriate conclusion is that the results provide support for the patient-referenced trajectory hypothesis, while the magnitude of the advantage remains model- and patient-dependent.
+
+Importantly, Step 13 found no statistically supported Personal-vs-Population advantage at the patient level. Therefore Step 14 must not be used to convert a directional effect into a statistically confirmed claim.
+
+The strongest defensible claim is therefore:
+"Patient-referenced and hybrid trajectory models showed consistent directional improvements in several primary models under strict patient-held-out evaluation, but the observed improvements were not statistically confirmed and should be considered preliminary evidence rather than demonstrated personalization superiority."
+
+This analysis concerns prediction of microbiome trajectory shift and does not establish prediction of clinical IBD flare.

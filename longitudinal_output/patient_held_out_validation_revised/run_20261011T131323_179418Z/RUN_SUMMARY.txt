@@ -1,0 +1,27 @@
+REVISED STEP 11 COMPLETED
+Output: C:\Endava\EndevLocal\PersonalizedMicrobiome\longitudinal_output\patient_held_out_validation_revised\run_20261011T131323_179418Z
+Matched target visits: 92; patients: 28.
+Fixed taxonomy panel: 578 features. Requested predictors per fold: 200.
+All primary representations have identical train/test eligible visits and targets.
+Primary models: RF, GB, SVR, KNN; fixed hyperparameters, no nested tuning.
+Negative paired error difference favors the left representation.
+FDR: primary Personal-Population across four models per metric; other contrasts exploratory.
+Patient-bootstrap intervals condition on fitted OOF predictions and do not refit models.
+Pooled correlation is descriptive. Future-gap adjustment is retrospective only.
+History baseline includes transitions observed up to the current visit.
+Prior-history volatility excludes the current visit and needs at least two earlier visits.
+Missing abundances replaced by zero; zero-total profiles removed; mapping/QC recorded.
+Same-week samples aggregated as mean normalized profiles unless --same-week error.
+These are revised results; do not mix with old Step 11 or automatically run old Steps 12-18.
+No claim of superiority follows from a negative point estimate alone.
+
+PRIMARY PAIRED RESULTS:
+            model metric  paired_patients  mean_difference  ci_lower  ci_upper  permutation_q
+    Random Forest    mae               28        -0.016849 -0.030488 -0.003590       0.049290
+    Random Forest   rmse               28        -0.018496 -0.033141 -0.004575       0.025520
+Gradient Boosting    mae               28        -0.019081 -0.034341 -0.004403       0.049290
+Gradient Boosting   rmse               28        -0.020676 -0.035862 -0.004897       0.025520
+              SVR    mae               28        -0.002674 -0.005249 -0.000335       0.064126
+              SVR   rmse               28        -0.003081 -0.005678 -0.000910       0.025520
+              KNN    mae               28        -0.003773 -0.011495  0.001400       0.324368
+              KNN   rmse               28        -0.002972 -0.010467  0.002982       0.525172

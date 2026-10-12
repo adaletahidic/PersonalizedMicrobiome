@@ -1,0 +1,5 @@
+model,primary_mae_direction,primary_rmse_direction,primary_mae_win_rate,primary_rmse_win_rate,step14_mae_win_rate,step14_rmse_win_rate,trimmed_delta_mae,trimmed_delta_rmse,mae_direction_preserved_after_trim,rmse_direction_preserved_after_trim,mae_statistically_supported,rmse_statistically_supported
+Random Forest,PERSONAL,PERSONAL,0.5172413793103449,0.4827586206896552,0.5172413793103449,0.4827586206896552,,,False,False,False,False
+Gradient Boosting,POPULATION,POPULATION,0.4137931034482758,0.3793103448275862,0.4137931034482758,0.3793103448275862,,,False,False,False,False
+SVR,PERSONAL,PERSONAL,0.4482758620689655,0.4137931034482758,0.4482758620689655,0.4137931034482758,,,False,False,False,False
+KNN,PERSONAL,PERSONAL,0.5862068965517241,0.5517241379310345,0.5862068965517241,0.5517241379310345,,,False,False,False,False

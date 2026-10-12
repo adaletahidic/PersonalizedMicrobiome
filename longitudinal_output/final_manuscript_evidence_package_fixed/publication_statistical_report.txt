@@ -1,0 +1,109 @@
+STEP 16 - FINAL PUBLICATION-READY STATISTICAL ANALYSIS
+======================================================================
+
+Research question:
+Does a patient-specific microbiome reference improve prediction of future microbiome trajectory shift compared with a population-level reference?
+
+PRIMARY ANALYSIS
+Models evaluated: 4
+Primary inferential unit: patient
+Primary comparison: Personal vs Population
+Primary metrics: MAE and RMSE
+Primary uncertainty method: paired patient-level bootstrap
+Primary significance check: paired sign-flip permutation test
+Secondary non-parametric test: Wilcoxon signed-rank test
+Multiple-testing correction: Benjamini-Hochberg FDR
+
+OVERALL RESULTS
+Personal lower MAE: 3/4
+Personal lower RMSE: 3/4
+Statistically supported MAE advantages: 0/4
+Statistically supported RMSE advantages: 0/4
+
+OVERALL EVIDENCE CLASS: FAVORABLE_PERSONALIZATION_SIGNAL_BUT_NOT_CONFIRMED
+
+MODEL-LEVEL RESULTS
+
+Random Forest:
+  Paired patients = 29
+  MAE Δ (Personal - Population) = -0.000803
+  MAE 95% bootstrap CI = [-0.021254, 0.020069]
+  MAE permutation FDR p = 0.940353
+  MAE Cohen dz = -0.0141
+  MAE Personal patient win rate = 0.5172
+  RMSE Δ (Personal - Population) = -0.004006
+  RMSE 95% bootstrap CI = [-0.025019, 0.016761]
+  RMSE permutation FDR p = 0.774361
+  RMSE Cohen dz = -0.0686
+  RMSE Personal patient win rate = 0.4828
+  MAE statistically supported = False
+  RMSE statistically supported = False
+
+Gradient Boosting:
+  Paired patients = 29
+  MAE Δ (Personal - Population) = 0.007257
+  MAE 95% bootstrap CI = [-0.013130, 0.028902]
+  MAE permutation FDR p = 0.691765
+  MAE Cohen dz = 0.1249
+  MAE Personal patient win rate = 0.4138
+  RMSE Δ (Personal - Population) = 0.003419
+  RMSE 95% bootstrap CI = [-0.019295, 0.025420]
+  RMSE permutation FDR p = 0.774361
+  RMSE Cohen dz = 0.0548
+  RMSE Personal patient win rate = 0.3793
+  MAE statistically supported = False
+  RMSE statistically supported = False
+
+SVR:
+  Paired patients = 29
+  MAE Δ (Personal - Population) = -0.006523
+  MAE 95% bootstrap CI = [-0.024569, 0.009770]
+  MAE permutation FDR p = 0.691765
+  MAE Cohen dz = -0.1354
+  MAE Personal patient win rate = 0.4483
+  RMSE Δ (Personal - Population) = -0.010428
+  RMSE 95% bootstrap CI = [-0.030573, 0.007979]
+  RMSE permutation FDR p = 0.626069
+  RMSE Cohen dz = -0.1937
+  RMSE Personal patient win rate = 0.4138
+  MAE statistically supported = False
+  RMSE statistically supported = False
+
+KNN:
+  Paired patients = 29
+  MAE Δ (Personal - Population) = -0.007722
+  MAE 95% bootstrap CI = [-0.022668, 0.007548]
+  MAE permutation FDR p = 0.691765
+  MAE Cohen dz = -0.1822
+  MAE Personal patient win rate = 0.5862
+  RMSE Δ (Personal - Population) = -0.013669
+  RMSE 95% bootstrap CI = [-0.030099, 0.003024]
+  RMSE permutation FDR p = 0.480176
+  RMSE Cohen dz = -0.2939
+  RMSE Personal patient win rate = 0.5517
+  MAE statistically supported = False
+  RMSE statistically supported = False
+
+INTERPRETATION
+The results provide a favorable and reasonably consistent personalization signal. Personal references outperform Population references descriptively across most primary models, but the paired statistical evidence does not establish statistically confirmed superiority.
+
+STATISTICAL QUALIFICATION
+The inferential unit is the patient rather than the individual longitudinal observation. Personal and Population predictions are therefore compared within the same held-out patients.
+Confidence intervals are obtained by paired bootstrap resampling of patient-level differences.
+Permutation inference uses paired sign-flips of the patient-level differences.
+Benjamini-Hochberg correction is applied across the primary model-level hypothesis tests.
+
+IMPORTANT SCOPE LIMITATION
+The prediction target is future microbiome trajectory shift / anomaly behavior.
+This analysis does not establish prediction of clinical IBD flare, diagnosis, treatment response, or other clinical outcomes.
+
+RECOMMENDED SCIENTIFIC CLAIM
+Patient-specific microbiome references showed a modest and generally favorable predictive signal for future microbiome trajectory shift compared with population references, although this advantage was not statistically confirmed.
+The findings motivate validation on larger and independent longitudinal microbiome cohorts.
+
+WHAT SHOULD NOT BE CLAIMED
+1. Personalization is not statistically proven superior unless the statistical support criteria above are met.
+2. The analysis does not establish clinical IBD flare prediction.
+3. Results should not be generalized beyond the evaluated longitudinal microbiome trajectory-shift task.
+
+END OF STEP 16

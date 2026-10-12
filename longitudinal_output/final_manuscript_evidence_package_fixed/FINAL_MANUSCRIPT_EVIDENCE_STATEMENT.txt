@@ -1,0 +1,48 @@
+FINAL MANUSCRIPT EVIDENCE STATEMENT
+====================================
+
+Validation design
+-----------------
+Strict patient-held-out validation evaluated 35 patients.
+
+The primary Personal-vs-Population comparison contains
+29 paired patients and
+93 paired target observations.
+
+The primary inferential unit is the patient.
+
+Target
+------
+The prediction target is future microbiome trajectory shift / anomaly behavior.
+
+This target does NOT establish clinical IBD flare prediction.
+
+Primary models
+--------------
+RF, GB, SVR, KNN
+
+Primary evidence
+----------------
+Personal reference had lower MAE for 3/4 models.
+Personal reference had lower RMSE for 3/4 models.
+
+Statistically supported MAE superiority: 0/4 models.
+Statistically supported RMSE superiority: 0/4 models.
+
+The descriptively strongest model was KNN.
+
+Overall interpretation
+----------------------
+FAVORABLE_PERSONALIZATION_SIGNAL_BUT_NOT_CONFIRMED
+
+Across strict patient-held-out evaluation, the patient-specific
+microbiome reference showed a favorable but not statistically confirmed
+performance signal relative to the population reference. Personalization
+yielded lower prediction error for 3 of 4 primary models for MAE and
+3 of 4 models for RMSE; however, none of the primary model comparisons
+provided statistically supported evidence of superiority.
+
+The evidence therefore does not justify the claim that personalization
+is statistically superior or consistently better across models.
+
+No clinical IBD flare-prediction claim is made.

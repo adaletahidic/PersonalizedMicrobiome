@@ -1,0 +1,42 @@
+STEP 17 - FINAL EVIDENCE / MODEL AUDIT
+======================================================================
+
+PRIMARY HYPOTHESIS
+A patient-specific microbiome reference improves prediction of future trajectory shift compared with a population reference.
+
+PRIMARY INFERENTIAL UNIT
+Patient.
+
+PRIMARY COMPARISON
+Personal vs Population.
+
+PRIMARY EVALUATION
+Strict patient-held-out out-of-fold predictions.
+
+PRIMARY MODELS
+Random Forest, Gradient Boosting, SVR, KNN
+
+OVERALL EVIDENCE CLASS
+FAVORABLE_PERSONALIZATION_SIGNAL_BUT_NOT_CONFIRMED
+
+MODEL CONSISTENCY
+Personal lower MAE in 3/4 models.
+Personal lower RMSE in 3/4 models.
+Statistically supported MAE advantage in 0/4 models.
+Statistically supported RMSE advantage in 0/4 models.
+
+PRIMARY MODEL BY DESCRIPTIVE EFFECT RANKING
+KNN
+
+PUBLICATION-READY CONCLUSION
+Across strict patient-held-out evaluation, the patient-specific microbiome reference showed a favorable but not statistically confirmed performance signal relative to the population reference. Personalization yielded lower prediction error for 3 of 4 primary models for MAE and 3 of 4 models for RMSE; however, none of the primary model comparisons provided statistically supported evidence of superiority.
+
+TARGET DISCLAIMER
+The prediction target was future microbiome trajectory shift / anomaly behavior. These analyses do not establish clinical IBD flare prediction.
+
+IMPORTANT INTERPRETATION RULE
+A lower prediction error in several models is interpreted as a favorable personalization signal, but not as proof of superiority unless the inferential analysis supports the difference.
+
+FINAL RECOMMENDATION
+Do NOT claim that personalization is statistically superior to the population reference.
+Use language such as 'favorable signal', 'suggestive improvement', or 'trend toward improved performance', while explicitly reporting that the difference was not statistically confirmed.

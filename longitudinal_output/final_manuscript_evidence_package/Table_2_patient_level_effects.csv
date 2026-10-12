@@ -1,0 +1,5 @@
+Model,Delta_MAE_Personal_minus_Population,Delta_RMSE_Personal_minus_Population,MAE_direction,RMSE_direction
+Random Forest,-0.0008031867193756,-0.0040057549271017,Personal favorable,Personal favorable
+Gradient Boosting,0.0072567965137252,0.0034194482415711,Population favorable,Population favorable
+SVR,-0.0065231109786551,-0.01042763887141,Personal favorable,Personal favorable
+KNN,-0.0077216919661328,-0.0136691516260612,Personal favorable,Personal favorable

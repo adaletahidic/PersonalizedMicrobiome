@@ -1,0 +1,4 @@
+comparison,models_evaluated,models_favoring_first_method_mae,models_favoring_first_method_rmse,models_with_statistically_supported_mae,models_with_statistically_supported_rmse
+PERSONAL vs POPULATION,4,3,3,0,0
+HYBRID vs POPULATION,4,2,3,0,0
+HYBRID vs PERSONAL,4,2,2,0,0

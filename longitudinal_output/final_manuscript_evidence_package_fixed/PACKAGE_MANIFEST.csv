@@ -1,0 +1,7 @@
+file,description
+fixed_cohort_summary.csv,Corrected strict primary cohort
+fixed_final_evidence_summary.csv,Corrected final evidence summary
+fixed_model_evidence_summary.csv,Primary model-level effects
+FINAL_MANUSCRIPT_EVIDENCE_STATEMENT.txt,Publication-safe conclusion
+Figure_primary_effect_sizes_fixed.png,Primary effect-size figure
+Figure_model_consistency_fixed.png,Model consistency figure

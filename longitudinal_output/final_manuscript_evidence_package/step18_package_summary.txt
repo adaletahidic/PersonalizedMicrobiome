@@ -1,0 +1,65 @@
+
+STEP 18 FINAL MANUSCRIPT EVIDENCE PACKAGE
+=========================================
+
+Status
+------
+COMPLETED
+
+Overall evidence class
+----------------------
+FAVORABLE_PERSONALIZATION_SIGNAL_BUT_NOT_CONFIRMED
+
+Strict evaluation
+-----------------
+Patients: 35
+OOF rows: 2210
+Paired observations: 465
+
+Primary models
+--------------
+Random Forest, Gradient Boosting, SVR, KNN
+
+Personalization direction
+-------------------------
+Lower MAE in 3/4 primary models.
+Lower RMSE in 3/4 primary models.
+
+Statistical confirmation
+------------------------
+Statistically supported primary models:
+0/4
+
+Interpretation
+--------------
+The Personal reference shows a favorable directional signal, but
+statistical superiority over the Population reference is not established.
+
+Clinical interpretation
+-----------------------
+The target is future microbiome trajectory shift/anomaly behavior.
+
+The current analysis does NOT establish:
+- clinical IBD flare prediction
+- clinical remission prediction
+- treatment response prediction
+- clinical validation
+- universal superiority of personalization
+
+Recommended publication wording
+--------------------------------
+"Across strict patient-held-out evaluation, the patient-specific
+microbiome reference showed a favorable but not statistically confirmed
+performance signal relative to the population reference."
+
+Generated outputs
+-----------------
+See:
+- FINAL_MANUSCRIPT_EVIDENCE_PACKAGE.md
+- Methods_Statistical_Analysis.md
+- Results.md
+- Discussion_and_Limitations.md
+- Final_Evidence_Statement.md
+- Claim_Safety_Guide.md
+- publication CSV tables
+- publication figures

@@ -1,0 +1,5 @@
+Evidence_Item,Classification,Finding,Interpretation
+Descriptive model ranking,DESCRIPTIVE,KNN showed the lowest observed personal-reference MAE among the primary models.,Descriptive only; not evidence of universal model superiority.
+Personal-reference direction,ROBUSTNESS / DESCRIPTIVE,Personal MAE was lower in 3/4 primary models and RMSE was lower in 3/4.,"Favorable signal, but not a statistically confirmed advantage."
+Statistical superiority,STATISTICAL,0/4 primary models showed statistically supported superiority.,The current evidence does not support a claim of statistical superiority if this count is zero.
+Clinical IBD flare prediction,UNSUPPORTED,The modeled target is future microbiome trajectory shift / anomaly behavior.,The current analysis should not be presented as a validated clinical IBD flare prediction model.
